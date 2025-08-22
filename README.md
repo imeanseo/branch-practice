@@ -1,4 +1,4 @@
-# blue circle
+# blue circle - Rebase test done.
 
 ## TODO
 1. 저장소 만들기 - (이름: branch-practice, public, README.md 추가, MIT LICENSE)
