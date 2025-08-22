@@ -1,5 +1,4 @@
-# branch-practice
-Review what I study yesterday
+# blue circle
 
 ## TODO
 1. 저장소 만들기 - (이름: branch-practice, public, README.md 추가, MIT LICENSE)
